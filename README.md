@@ -1,5 +1,5 @@
 [LTClock ReadME.md](https://github.com/user-attachments/files/36167129/LTClock.ReadME.md)
-# LTC Timecode — macOS App (v30)
+# LTC Timecode — macOS App
 
 A native macOS (SwiftUI/AppKit) application that converts the computer's system clock into SMPTE Linear Timecode (LTC) audio, output through a selected audio interface and channel.
 
